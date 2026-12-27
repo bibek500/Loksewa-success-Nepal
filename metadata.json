@@ -1,0 +1,6 @@
+{
+  "name": "Loksewa Success Nepal",
+  "description": "Complete Nepal Public Service Commission (Lok Sewa Aayog) exam preparation app with MCQs, mock tests, past papers, study notes, performance analytics, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
